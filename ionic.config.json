@@ -1,0 +1,7 @@
+{
+  "name": "TareaSemana3",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
