@@ -1,0 +1,112 @@
+:host {
+  --color-principal: #00BFA5; // Un teal vibrante (verde-azulado)
+  --color-principal-oscuro: #00897B;
+  --color-principal-claro: #B2DFDB;
+  --color-fondo-pagina: #F7FFFE; // Un fondo menta muy pálido, casi blanco
+  --color-texto-oscuro: #004D40; // Texto principal (muy oscuro)
+  --color-texto-secundario: #00796B; // Texto secundario (más suave)
+}
+
+ion-toolbar {
+  --background: linear-gradient(135deg, var(--color-principal) 0%, var(--color-principal-oscuro) 100%);
+  --color: #ffffff; // Texto blanco para contraste
+}
+
+ion-content {
+  --background: var(--color-fondo-pagina);
+}
+
+ion-card {
+  background: #ffffff; // Blanca pura para contrastar
+
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border-radius: 16px; // Esquinas más redondeadas = más "amigable"
+  margin-bottom: 24px;
+}
+
+ion-card ion-avatar {
+  width: 60px;
+  height: 60px;
+
+  background: rgba(var(--ion-color-primary-rgb), 0.08);
+  padding: 4px; /* Opcional, si usas una imagen */
+  border: 2px solid var(--color-principal-claro);
+
+
+  ion-icon {
+    font-size: 52px; // Un poco más pequeño para que quepa el borde
+    color: var(--color-principal); // ¡Usamos nuestro color principal!
+  }
+}
+
+ion-card ion-label {
+  h2 {
+    font-size: 1.3rem;
+    font-weight: 700; // Más grueso (bold)
+    color: var(--color-texto-oscuro); // Nuestro color de texto oscuro
+    margin-bottom: 4px;
+  }
+
+  p {
+    font-size: 0.9rem;
+    color: var(--color-texto-secundario); // Nuestro color secundario
+  }
+}
+
+
+// --- 4. Formulario de Edición (Claridad y Estilo) ---
+
+ion-list {
+  background: transparent; // Quitamos el fondo de la lista
+}
+
+ion-list-header {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-texto-oscuro);
+  margin-top: 16px;
+}
+
+ion-item {
+  --background: transparent; // Sin fondo, para ver el fondo de la página
+  
+  /* Cuando el input está enfocado, usamos nuestro color principal */
+  --highlight-color-focused: var(--color-principal);
+
+  ion-input {
+    --color: #000000; // <-- Texto del input en negro
+  }
+
+  ion-icon[slot="start"] {
+    color: var(--color-texto-secundario); // Iconos con color secundario
+    margin-right: 12px;
+  }
+  
+  /* Un "hover" sutil */
+  &.item-interactive-focus {
+    background: rgba(178, 223, 219, 0.2); // Un menta muy transparente
+  }
+}
+
+div.ion-padding {
+  margin-top: 24px;
+}
+
+ion-button {
+  /* ¡El mismo degradado que la cabecera para consistencia! */
+  --background: linear-gradient(135deg, var(--color-principal) 0%, var(--color-principal-oscuro) 100%);
+  
+  /* Un efecto de "glow" sutil usando el color principal */
+  --box-shadow: 0 4px 10px rgba(0, 191, 165, 0.4);
+  
+  /* Botones tipo "píldora" (pill) se ven muy modernos */
+  --border-radius: 25px; 
+  
+  height: 50px;
+  font-weight: 700; // Texto en negrita
+  font-size: 1rem;
+  text-transform: uppercase; // Opcional, pero da más fuerza
+  
+  /* Color al presionar el botón */
+  --background-activated: var(--color-principal-oscuro);
+}

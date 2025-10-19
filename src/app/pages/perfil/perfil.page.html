@@ -1,0 +1,53 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>Perfil de Usuario</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+
+  <ion-card>
+    <ion-item lines="none" class="ion-padding-top ion-padding-bottom">
+      <ion-avatar slot="start">
+        <ion-icon size="large" name="person-circle-outline" color="primary"></ion-icon>
+
+        </ion-avatar>
+      
+      <ion-label>
+        <h2>Nombre Actual</h2>
+        <p>usuario.actual@email.com</p>
+      </ion-label>
+    </ion-item>
+  </ion-card>
+
+
+  <ion-list>
+    <ion-list-header>
+      <ion-label>Editar Información</ion-label>
+    </ion-list-header>
+
+    <ion-item>
+      <ion-icon slot="start" name="person-outline"></ion-icon>
+      <ion-input label="Nombre" label-placement="floating" value="Nombre Actual" type="text"></ion-input>
+    </ion-item>
+
+    <ion-item>
+      <ion-icon slot="start" name="call-outline"></ion-icon>
+      <ion-input label="Teléfono" label-placement="floating" type="tel" placeholder="(Opcional) 555-1234"></ion-input>
+    </ion-item>
+    
+    <ion-item>
+      <ion-icon slot="start" name="mail-outline"></ion-icon>
+      <ion-input label="Correo Electrónico" label-placement="floating" value="usuario.actual@email.com" type="email"></ion-input>
+    </ion-item>
+  </ion-list>
+
+
+  <div class="ion-padding">
+    <ion-button expand="block" (click)="GuardarCambios()">
+      Guardar Cambios
+      <ion-icon slot="end" name="save-outline"></ion-icon>
+    </ion-button>
+  </div>
+
+</ion-content>
